@@ -502,6 +502,7 @@ of one or more aspects of a video game, such as how it looks or behave.
 - [BG3 Mod Auto Translator](https://www.nexusmods.com/baldursgate3/mods/15778) - Tool to translate mod automatically using DeepL.
 - [BG3Cam](https://github.com/shalzuth/BG3Cam) - Baldur's Gate 3 camera mod to zoom and tilt the camera.
 - [BG3 Modding Community Wiki](https://wiki.bg3.community) - Baldur's Gate 3 modding wiki: tutorials, guides, resources and some lore.
+- [BG3 Mods Load Order Checker](https://bg3mods.com/bg3-mod-planner/#check) - Browser-based Baldur's Gate 3 load order checker for modsettings.lsx or BG3 Mod Manager exports, with a per-patch mod compatibility tracker and install guides.
 - [BG3WASD](https://github.com/Ch4nKyy/BG3WASD) - WASD Character Movement Mod for Baldur's Gate 3.
 - [LaughingLeader's Baldur's Gate 3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager) - Mod manager for Baldur's Gate 3.
 - [Mod Configuration Menu](https://www.nexusmods.com/baldursgate3/mods/9162) - BG3 in-game graphical interface that allows players to intuitively manage mod settings and custom mod widgets.
